@@ -146,7 +146,7 @@ Select * From Teachers_Details where Mob_No Like '%522';
 
 Select * From Teachers_Details where Mob_No Like '_5%';
 
-Select * From Teachers_Details where Mob_No Like '%2_';
+Select * From Teachers_Details where Mob_No Like '%56_';
 
 Select * From Teachers_Details where Mob_No Like '%66_';
 
