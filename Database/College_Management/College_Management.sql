@@ -138,7 +138,7 @@ Select * From Teachers_Details;
 
 Select * From Teachers_Details where Mob_No Like '8%';
 
-Select * From Teachers_Details where Mob_No Like '%55%';
+Select * From Teachers_Details where Mob_No Like '%599%';
 
 Select * From Teachers_Details where Mob_No Like '8%';
 
