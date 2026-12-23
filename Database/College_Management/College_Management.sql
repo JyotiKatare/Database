@@ -134,6 +134,8 @@ Select * From Teachers_Details where Name Like '%ni';
 
 Select * From Teachers_Details where Name Like '%ar%';
 
+Select * From Teachers_Details where Name Like '%a';
+
 Select * From Teachers_Details;
 
 Select * From Teachers_Details where Mob_No Like '8%';
