@@ -47,6 +47,8 @@ Insert Into Login_Details (Password, UserId, Username) Values ('W1234',105,'Watc
 
 Select * From Login_Details;
 
+Select * From Login_Details;
+
 Insert Into Login_Details Values (107,'Peon','P1234');
 
 Select * From Teachers_Details;
