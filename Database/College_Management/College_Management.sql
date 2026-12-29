@@ -148,6 +148,8 @@ Select * From Teachers_Details where Mob_No Like '8%';
 
 Select * From Teachers_Details where Mob_No Like '%522';
 
+Select * From Teachers_Details;
+
 Select * From Teachers_Details where Mob_No Like '_5%';
 
 Select * From Teachers_Details where Mob_No Like '%56_';
