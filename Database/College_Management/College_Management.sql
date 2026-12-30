@@ -53,6 +53,8 @@ Insert Into Login_Details Values (107,'Peon','P1234');
 
 Select * From Teachers_Details;
 
+Select * From Login_Details;
+
 Insert Into Teachers_Details (TID, Name, Qualification, Salary, DOB, Mob_No, City) 
 					  Values (345,'Monika Pawar','M.Ed',150000,'12-04-1998',1234567890,'Kolhapur');
 Insert Into Teachers_Details (TID, Name, Qualification, Salary, DOB, Mob_No) 
