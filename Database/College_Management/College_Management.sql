@@ -32,6 +32,8 @@ Select * From Admin_Login;
 
 Select * From Teachers_Details;
 
+Select * From Admin_Login;
+
 Select * From Login_Details;
 
 Insert Into Admin_Login (Username,Password) Values ('Karad','K');
